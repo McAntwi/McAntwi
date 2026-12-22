@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Antwi
+Computer Engineer from Ghana building secure real-world systems
+and researching AI-powered cybersecurity.
 
-<!--
-**McAntwi/McAntwi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I'm Building
+- Blog Site: React + Node.js/Express API
+- Portfolio Site: Projects and research evidence
+- Hotspot Billing System: Auto-voucher, mobile money integration
 
-Here are some ideas to get you started:
+## Research Interest
+AI-powered cybersecurity, intelligent intrusion detection,
+adversarial machine learning, and post-quantum / quantum
+secure communication for resource-constrained systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus: Build -> Attack Legally -> Defend -> Detect with AI
+Node.js/Express, React, Linux, Git, Docker, SQL
+Burp Suite, Nmap, Wireshark, Metasploit (lab)
+Python, scikit-learn, PyTorch
+
+## Goal
+Masters/PhD in Cybersecurity, AI, or Computer Engineering.
+Evidence over certificates: system + report + repository.
